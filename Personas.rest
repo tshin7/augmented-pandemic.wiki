@@ -1,0 +1,33 @@
+Sharon-
+
+**Sarah Jones**
+
+.. image :: http://tinyurl.com/h8wkby2
+  :height: 250px
+  :scale: 25%
+
+..
+
+* Facts and Demographics
+
+  - 20 years old
+
+  - has a younger sibling
+
+  - Part-time job as a cashier
+
+  - casual gamer
+
+* Behaviors
+
+  - Uses phone, computer, social media often
+
+  - Mildly motivated to eat healthily and exercise regularly
+
+  - Follows trends
+
+* Needs and Goals
+
+  - Bonding activities with friends
+
+  - Graduate college
